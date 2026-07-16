@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JC Global Imports</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+
+   <header>
+
+    <div class="logo">
+        <img src="./logo.png" alt="JC Global Imports">
+    </div>
+
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="servicios.html">Servicios</a>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="contacto.html">Contacto</a>
+    </nav>
+
+    <a href="customs.html" class="customs-logo">
+        <img src="./logo-customs.png" alt="JC Customs">
+    </a>
+
+</header>
+
+    <main class="hero">
+        <h1>Importamos tus ideas.</h1>
+        <p>Soluciones de importación de China a México para empresas y emprendedores.</p>
+
+        <div class="hero-buttons">
+
+    <button onclick="abrirCotizacion()">
+    Cotiza gratis
+</button>
+
+
+    <a href="contacto.html" class="asesor-btn">
+        <i class="fa-brands fa-whatsapp"></i>
+        Contacta un asesor
+    </a>
+
+</div>
+
+    </main>
+
+
+<section class="nosotros-preview">
+
+    <h2>
+        Importamos oportunidades, conectamos negocios.
+    </h2>
+
+    <p>
+        En JC Global Imports ayudamos a empresas y emprendedores
+        a encontrar proveedores confiables en China y llevar sus
+        productos hasta México.
+    </p>
+
+</section>
+
+
+<section id="servicios" class="servicios">
+
+    <h2>Nuestros servicios</h2>
+
+    <div class="cards">
+
+        <div class="card">
+
+            <h3>📦 Importación desde China</h3>
+
+            <p>
+                Te ayudamos a encontrar productos y proveedores confiables
+                para traer tus ideas del mercado chino a México.
+            </p>
+
+        </div>
+
+
+        <div class="card">
+
+            <h3>🔎 Búsqueda de proveedores</h3>
+
+            <p>
+                Conectamos tu negocio con fabricantes internacionales
+                según tus necesidades.
+            </p>
+
+        </div>
+
+
+        <div class="card">
+
+            <h3>🚢 Logística internacional</h3>
+
+            <p>
+                Seguimiento del proceso de transporte y llegada
+                de tu mercancía a México.
+            </p>
+
+        </div>
+
+
+        <div class="card">
+
+            <h3>🤝 Asesoría personalizada</h3>
+
+            <p>
+                Te acompañamos durante el proceso para realizar
+                una importación segura y eficiente.
+            </p>
+
+        </div>
+
+
+    </div>
+
+
+    <a href="servicios.html">
+        <button>
+            Conocer servicios
+        </button>
+    </a>
+
+
+</section>
+
+
+<section class="proceso">
+
+    <h2>¿Cómo trabajamos?</h2>
+
+    <div class="proceso-cards">
+
+        <div class="paso">
+            <span>1</span>
+            <h3>Cotización</h3>
+            <p>
+                Analizamos tu proyecto y te brindamos una propuesta personalizada.
+            </p>
+        </div>
+
+
+        <div class="paso">
+            <span>2</span>
+            <h3>Búsqueda de proveedor</h3>
+            <p>
+                Encontramos fabricantes confiables para tu producto.
+            </p>
+        </div>
+
+
+        <div class="paso">
+            <span>3</span>
+            <h3>Importación</h3>
+            <p>
+                Gestionamos la logística para traer tu mercancía a México.
+            </p>
+        </div>
+
+
+        <div class="paso">
+            <span>4</span>
+            <h3>Entrega</h3>
+            <p>
+                Recibe tu producto listo para iniciar operaciones.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+<footer>
+
+    <div class="footer-content">
+
+        <div>
+            <img src="./logo.png" alt="JC Global Imports">
+            <p>
+                Importaciones de China a México
+                para empresas y emprendedores.
+            </p>
+        </div>
+
+
+        <div>
+            <h3>Enlaces</h3>
+
+            <a href="index.html">Inicio</a>
+            <a href="servicios.html">Servicios</a>
+            <a href="nosotros.html">Nosotros</a>
+            <a href="contacto.html">Contacto</a>
+
+        </div>
+
+
+        <div>
+            <h3>Contacto</h3>
+
+            <p>
+                📞 +52 444 130 9853
+            </p>
+
+            <p>
+                📧 contact.jcimports@gmail.com
+            </p>
+
+        </div>
+
+
+    </div>
+
+
+    <p class="copyright">
+        © 2026 JC Global Imports. Todos los derechos reservados.
+    </p>
+
+</footer>
+<div class="cotizacion-modal" id="cotizacionModal">
+
+    <div class="cotizacion-box">
+
+        <span class="cerrar" onclick="cerrarCotizacion()">✕</span>
+
+        <h2>Cotiza tu importación</h2>
+
+
+        <div id="paso1">
+
+            <h3>Paso 1 de 3</h3>
+
+            <label>¿Qué tipo de mercancía vas a importar?</label>
+
+            <input id="producto" type="text" placeholder="Ej. maquinaria, electrónicos, textiles">
+
+
+            <label>¿De qué país vas a importar?</label>
+
+            <select id="pais">
+
+                <option>China</option>
+                <option>Estados Unidos</option>
+                <option>España</option>
+                <option>Otro</option>
+
+            </select>
+
+
+            <label>¿En cuánto tiempo necesitas tu importación?</label>
+
+            <select id="tiempo">
+
+                <option>Lo antes posible</option>
+                <option>1 a 3 meses</option>
+                <option>3 a 6 meses</option>
+                <option>Más de 6 meses</option>
+
+            </select>
+
+
+            <button onclick="siguientePaso(2)">
+                Siguiente
+            </button>
+
+        </div>
+
+
+
+        <div id="paso2" style="display:none;">
+
+            <h3>Paso 2 de 3</h3>
+
+
+            <label>¿Cuál es el valor aproximado de la mercancía?</label>
+
+            <select id="valor">
+
+                <option>Menos de $1,000 USD</option>
+                <option>$1,000 - $5,000 USD</option>
+                <option>$5,000 - $20,000 USD</option>
+                <option>Más de $20,000 USD</option>
+
+            </select>
+
+
+
+            <label>¿Has importado antes?</label>
+
+            <select id="importado">
+
+                <option>Sí</option>
+                <option>No</option>
+
+            </select>
+
+
+
+            <label>¿Cómo te gustaría ser contactado?</label>
+
+            <select id="contacto">
+
+                <option>WhatsApp</option>
+                <option>Llamada</option>
+                <option>Correo electrónico</option>
+
+            </select>
+
+
+            <button onclick="siguientePaso(3)">
+                Siguiente
+            </button>
+
+
+        </div>
+
+
+
+
+        <div id="paso3" style="display:none;">
+
+            <h3>Paso 3 de 3</h3>
+
+
+            <label>Nombre *</label>
+
+            <input id="nombre" type="text" placeholder="Tu nombre completo">
+
+
+
+            <label>Teléfono *</label>
+
+            <input id="telefono" type="text" placeholder="Número de WhatsApp">
+
+
+
+            <label>Correo *</label>
+
+            <input id="correo" type="email" placeholder="correo@ejemplo.com">
+
+
+
+            <label>Comentarios adicionales</label>
+
+            <textarea id="comentarios" placeholder="Cuéntanos más sobre tu proyecto"></textarea>
+
+
+
+            <button onclick="enviarCotizacion()">
+                Enviar solicitud
+            </button>
+
+
+        </div>
+
+
+    </div>
+
+</div>
+<div class="whatsapp-float" onclick="abrirFormulario()">
+
+    <i class="fa-brands fa-whatsapp"></i>
+
+    <span>
+        Contacta un asesor
+    </span>
+
+</div>
+
+
+<div class="whatsapp-form" id="whatsappForm">
+
+    <h3>Cuéntanos tu idea</h3>
+
+
+    <input id="nombre" type="text" placeholder="Nombre">
+
+
+    <input id="producto" type="text" placeholder="Producto a importar">
+
+
+    <input id="cantidad" type="text" placeholder="Cantidad aproximada">
+
+
+    <textarea id="idea" placeholder="Cuéntanos tu proyecto"></textarea>
+
+
+    <button onclick="enviarWhatsapp()">
+        Enviar por WhatsApp
+    </button>
+
+
+</div>
+
+
+<script>
+
+function abrirFormulario(){
+
+    document.getElementById("whatsappForm").classList.toggle("mostrar");
+
+}
+
+
+function enviarWhatsapp(){
+
+    let nombre = document.getElementById("nombre").value;
+
+    let producto = document.getElementById("producto").value;
+
+    let cantidad = document.getElementById("cantidad").value;
+
+    let idea = document.getElementById("idea").value;
+
+
+    let mensaje = 
+    `Hola JC Global Imports.%0A%0A
+    Mi nombre es: ${nombre}%0A
+    Producto que deseo importar: ${producto}%0A
+    Cantidad aproximada: ${cantidad}%0A
+    Mi idea/proyecto: ${idea}`;
+
+
+    window.open(
+        `https://wa.me/524441309853?text=${mensaje}`,
+        "_blank"
+    );
+
+}
+
+</script>
+<script>
+
+function abrirFormulario(){
+
+    document.getElementById("whatsappForm").classList.toggle("mostrar");
+
+}
+
+
+function enviarWhatsapp(){
+
+    let nombre = document.getElementById("nombre").value;
+    let producto = document.getElementById("producto").value;
+    let cantidad = document.getElementById("cantidad").value;
+    let idea = document.getElementById("idea").value;
+
+
+    let mensaje = 
+    `Hola JC Global Imports.%0A%0A
+    Mi nombre es: ${nombre}%0A
+    Producto que deseo importar: ${producto}%0A
+    Cantidad aproximada: ${cantidad}%0A
+    Mi idea/proyecto: ${idea}`;
+
+
+    window.open(
+        `https://wa.me/524441309853?text=${mensaje}`,
+        "_blank"
+    );
+
+}
+
+
+
+function abrirCotizacion(){
+
+    document.getElementById("cotizacionModal").style.display = "flex";
+
+}
+
+
+function cerrarCotizacion(){
+
+    document.getElementById("cotizacionModal").style.display = "none";
+
+}
+
+
+
+function siguientePaso(paso){
+
+    document.getElementById("paso1").style.display = "none";
+    document.getElementById("paso2").style.display = "none";
+    document.getElementById("paso3").style.display = "none";
+
+
+    document.getElementById("paso" + paso).style.display = "block";
+
+}
+
+
+
+function enviarCotizacion(){
+
+    let datos = {
+
+        producto: document.getElementById("producto").value,
+        pais: document.getElementById("pais").value,
+        tiempo: document.getElementById("tiempo").value,
+
+        valor: document.getElementById("valor").value,
+        importado: document.getElementById("importado").value,
+        contacto: document.getElementById("contacto").value,
+
+        nombre: document.getElementById("nombre").value,
+        telefono: document.getElementById("telefono").value,
+        correo: document.getElementById("correo").value,
+
+        comentarios: document.getElementById("comentarios").value
+
+    };
+
+
+    fetch("https://script.google.com/macros/s/AKfycbwZww4OHL9hw9739nNn34USuwOxKbocj7J350Hfh5E-1aqsFMql-LIZlc3eBxbJZD_4/exec", {
+
+        method:"POST",
+
+        body: JSON.stringify(datos)
+
+    })
+
+    .then(respuesta => respuesta.text())
+
+    .then(resultado => {
+
+        alert("¡Solicitud enviada correctamente!");
+
+        cerrarCotizacion();
+
+    })
+
+    .catch(error => {
+
+        alert("Hubo un error al enviar");
+
+        console.log(error);
+
+    });
+
+
+}
+
+
+</script>
+</body>
+
+</html>
